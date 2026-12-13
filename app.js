@@ -5,14 +5,15 @@
   const LATEST = (r) => `https://github.com/${r}/releases/latest`;
 
   const EN = {
+    "nav.dl": "Downloads", "nav.install": "Install", "preview": "Preview", "close": "Close",
     "title": "ReX & XenoBrex downloads",
     "inapp.body": "Use the app's menu to open this page in your browser, then download. If there's no such option, copy the link and paste it into your browser.",
     "inapp.copy": "Copy link",
     "nav.faq": "FAQ",
-    "hero.lead": "Phone dashboard and tuning tools for aRacer RC X series ECUs. Free and open source.",
+    "hero.lead": "Free, open-source tools for live gauges, ride logs and ECU tuning.",
     "pick.label": "Your device",
     "pick.all": "All downloads",
-    "hero.warn": "Unofficial, not affiliated with aRacer. Every tuning function that writes to the ECU, in both ReX and XenoBrex, is untested on a real vehicle. Use at your own risk.",
+    "hero.warn": "Unofficial. Not affiliated with aRacer. ECU tuning writes are untested on real vehicles. Use at your own risk.",
     "rex.tag": "Phone app",
     "rex.desc": "Live dashboard, ride logging and live tuning on your phone.",
     "rex.shots": "ReX screenshots",
@@ -22,13 +23,13 @@
     "rex.ios.req": "iOS 15 or later",
     "rex.ios.hint": "Can't be installed directly; sign it with your own Apple ID. The iOS build hasn't been launched on a device yet, and its connection to a real bike is unverified.",
     "rex.ios.how": "Install steps",
-    "rex.risk": "Every tuning function that writes to the ECU (live tuning, Restore, stock-tune restore, password change, QB flash) is untested on a real vehicle. Use at your own risk. Monitoring and dashboard controls have only been verified on a real bike with the Android app and a Mini X.",
+    "rex.risk": "Tuning writes are untested on real bikes. Use at your own risk. Only gauges and controls on Android with Mini X have been verified on a bike.",
     "xb.tag": "Desktop / iPad",
     "xb.desc": "Open tune files, edit tables and tune live.",
     "xb.ipad.small": "iPadOS 15+, sign it yourself",
     "xb.hint": "The installers are unsigned: on Windows and macOS, allow it manually the first time you open it. On Linux, make the AppImage executable first. The iPad build hasn't run on a real iPad or been connected to an ECU.",
     "xb.all": "All files on GitHub Releases (including the Linux .tar.gz)",
-    "xb.risk": "Every function that writes to the ECU (live tuning, full write-back, backup restore, stock-tune restore, password change, QB flash) is untested on a real vehicle. Use at your own risk.",
+    "xb.risk": "All ECU writes are untested on real bikes. Use at your own risk. An interrupted QB flash can leave the ECU unable to start.",
     "alt.advanced": "Advanced dashboard",
     "alt.cruise": "Cruise dashboard",
     "alt.monitor": "Monitor",
@@ -70,18 +71,18 @@
       name: { apk: "ReX（Android）", ipa: "ReX IPA", xbipa: "XenoBrex iPad 版", msi: "XenoBrex（Windows x64）", dmg: "XenoBrex（macOS Apple Silicon）", appimage: "XenoBrex（Linux x64）" },
       btn: { apk: "下載 APK", ipa: "下載 IPA（需自行簽署）" },
       viaShort: "到 GitHub Releases",
-      iosSteps: "看 iPhone 安裝步驟", iosStepsIpad: "看 iPad 安裝步驟", phoneToo: "手機版 ReX 在下面", allDl: "看全部下載", xbList: "看 XenoBrex 各平台下載",
+      iosSteps: "看 iPhone 安裝步驟", iosStepsIpad: "看 iPad 安裝步驟", phoneToo: "手機版 ReX", allDl: "選擇下載版本", xbList: "下載 XenoBrex",
       noteIos: "需要 iOS／iPadOS 15 以上，要用自己的 Apple ID 簽署安裝。",
       noteAndroid: "需要 Android 10 以上。",
-      noteWin: "Windows 版是 x64。",
+      noteWin: "僅支援 x64。",
       seeReq: "看系統需求",
       tooOld: (v) => (device === "ipad" ? `ReX 和 XenoBrex iPad 版都需要 iPadOS 15 以上，你的系統是 ${v}。` : device === "android" ? `ReX 需要 Android 10 以上，你的系統是 ${v}。` : `ReX 需要 iOS 15 以上，你的系統是 ${v}。`),
       noteChromeos: "ChromeOS 沒有專用版本，請看下面的全部下載。",
       noteOther: "請從下面選你的裝置。",
-      ver: (v, d) => (d ? `最新版 ${v}（${d}）` : `最新版 ${v}`),
+      ver: (v, d) => (d ? `${v}` : `最新版 ${v}`),
       fail: (n) => `暫時讀不到 ${n} 的最新版資訊，${n} 的按鈕會帶你到 GitHub Releases 頁。`,
       noteMacArch: "XenoBrex Mac 版只支援 Apple Silicon（M 系列）。",
-      noteArch: "Linux 版是 x64。",
+      noteArch: "僅支援 x64。",
       copied: "已複製網址",
       copyFail: "沒辦法自動複製，請手動複製：",
     },
@@ -91,7 +92,7 @@
       name: { apk: "ReX (Android)", ipa: "ReX IPA", xbipa: "XenoBrex for iPad", msi: "XenoBrex (Windows x64)", dmg: "XenoBrex (macOS Apple Silicon)", appimage: "XenoBrex (Linux x64)" },
       btn: { apk: "Download APK", ipa: "Download IPA (sign it yourself)" },
       viaShort: "via GitHub Releases",
-      iosSteps: "iPhone install steps", iosStepsIpad: "iPad install steps", phoneToo: "ReX for phones is below", allDl: "All downloads", xbList: "XenoBrex downloads by platform",
+      iosSteps: "iPhone install steps", iosStepsIpad: "iPad install steps", phoneToo: "ReX for mobile", allDl: "All downloads", xbList: "Get XenoBrex",
       noteIos: "Requires iOS / iPadOS 15 or later; sign and install it with your own Apple ID.",
       noteAndroid: "Requires Android 10 or later.",
       noteWin: "The Windows version is x64.",
@@ -99,7 +100,7 @@
       tooOld: (v) => (device === "ipad" ? `ReX and XenoBrex for iPad both need iPadOS 15 or later; your system is ${v}.` : device === "android" ? `ReX needs Android 10 or later; your system is ${v}.` : `ReX needs iOS 15 or later; your system is ${v}.`),
       noteChromeos: "There's no ChromeOS build; see all downloads below.",
       noteOther: "Pick your device from the list below.",
-      ver: (v, d) => (d ? `Latest ${v} (${d})` : `Latest ${v}`),
+      ver: (v, d) => (d ? `${v}` : `Latest ${v}`),
       fail: (n) => `Couldn't load the latest ${n} version right now; its buttons open the GitHub Releases page.`,
       noteMacArch: "The Mac version of XenoBrex is Apple Silicon (M-series) only.",
       noteArch: "The Linux version is x64.",
@@ -171,8 +172,8 @@
     windows: [["#xb", true, "xbList"], ["#rex", false, "phoneToo"]],
     mac: [["#xb", true, "xbList"], ["#rex", false, "phoneToo"]],
     linux: [["#xb", true, "xbList"], ["#rex", false, "phoneToo"]],
-    chromeos: [["#rex", true, "allDl"]],
-    other: [["#rex", true, "allDl"]],
+    chromeos: [["#downloads", true, "allDl"]],
+    other: [["#downloads", true, "allDl"]],
   };
   const NEEDS = { android: ["rex"], iphone: ["rex"], ipad: ["rex", "xb"] };
   const NOTE = { android: "noteAndroid", iphone: "noteIos", ipad: "noteIos", windows: "noteWin", mac: "noteMacArch", linux: "noteArch", chromeos: "noteChromeos", other: "noteOther" };
@@ -271,6 +272,19 @@
     }
   });
 
+  if (typeof HTMLDialogElement !== "undefined" && HTMLDialogElement.prototype.showModal) {
+    document.querySelectorAll("[data-show]").forEach(button => {
+      const gallery = document.getElementById(button.dataset.show);
+      const dialog = document.createElement("dialog");
+      gallery.before(dialog);
+      dialog.append(gallery);
+      dialog.setAttribute("aria-label", gallery.querySelector("strong").textContent);
+      button.hidden = false;
+      button.addEventListener("click", () => dialog.showModal());
+      dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+      gallery.querySelector(".close").addEventListener("click", () => dialog.close());
+    });
+  }
   render();
   load("rex");
   load("xb");
