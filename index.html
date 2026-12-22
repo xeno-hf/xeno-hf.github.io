@@ -26,10 +26,10 @@
 </div>
 
 <header class="top"><div class="wrap bar">
-<a class="brand" href="#"><svg aria-hidden="true" viewBox="0 0 48 32" width="42" height="30" fill="currentColor"><path d="M1 1h11l9 11L32 1h14L26 20H16zM0 31l12-11 5 6-5 5zm23-9h11l8 9H30z"/></svg>xeno-hf</a>
+<a class="brand" href="#"><svg aria-hidden="true" viewBox="0 0 48 32" width="42" height="30" fill="currentColor"><path d="M1 1h11l9 11L32 1h14L26 20H16zM0 31l12-11 5 6-5 5zm23-9h11l8 9H30z"/></svg><span>xeno-hf</span></a>
 <nav><a href="#downloads" data-i18n="nav.dl">下載</a><a href="#ios" data-i18n="nav.install">安裝</a><a href="#faq" data-i18n="nav.faq">常見問題</a>
 <a class="git" href="https://github.com/xeno-hf">GitHub ↗</a>
-<button id="lang" type="button" lang="en">English</button></nav></div></header>
+<button id="lang" type="button" lang="en" hidden>English</button></nav></div></header>
 <main>
 <section class="hero"><div class="wrap">
 <div class="intro"><div class="kicker"><i></i> aRacer RC X SERIES</div>
@@ -42,7 +42,7 @@
 <div class="wrap products" id="downloads"><section id="rex" class="product">
 <div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 18h4"/></svg><span data-i18n="rex.tag">手機儀表</span></div>
 <span class="ver" id="rex-ver"></span></div>
-<div class="row"><h2>ReX</h2><button class="preview" hidden type="button" data-show="rex-shots"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span data-i18n="preview">看畫面</span></button></div>
+<div class="row"><h2>ReX</h2><button class="preview" hidden type="button" data-show="rex-shots" data-i18n-label="rex.preview" aria-label="看畫面：ReX"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span data-i18n="preview">看畫面</span></button></div>
 <p class="desc" data-i18n="rex.desc">看即時數據、錄製騎乘紀錄、調整油圖。</p>
 <div class="gallery" id="rex-shots"><div class="row"><strong>ReX</strong><button class="close" type="button" aria-label="關閉" data-i18n-label="close">×</button></div><div class="shots" tabindex="0" role="group" data-i18n-label="rex.shots" aria-label="ReX 畫面">
       <img src="img/rex/advanced.webp" width="640" height="1315" data-i18n-alt="alt.advanced" alt="進階儀表" loading="lazy">
@@ -55,7 +55,7 @@
     <p class="cap" data-i18n="shots.cap">畫面為介面示意。</p>
 
 </div>
-<p class="risk" id="rex-dl" data-i18n="rex.risk">調校寫入未經實車實測，風險自負。監控與儀表控制僅在 Android 搭配 Mini X 實測過。</p>
+<p class="risk" id="rex-dl" data-i18n="rex.risk">即時調校、還原、還原原廠調校、改調校密碼、QB 燒錄都未經實車實測，風險自負。QB 中斷可能導致 ECU 無法啟動。監控與儀表控制僅在 Android 搭配 Mini X 實測過。</p>
     <div class="dl-grid">
       <div class="dl card" id="req-android">
         <h3>Android</h3>
@@ -75,7 +75,7 @@
 </section><section id="xb" class="product">
 <div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 3h16q2 0 2 2v11H2V5q0-2 2-2M12 16v5m-5 0h10"/></svg><span data-i18n="xb.tag">電腦與 iPad</span></div>
 <span class="ver" id="xb-ver"></span></div>
-<div class="row"><h2>XenoBrex</h2><button class="preview" hidden type="button" data-show="xb-shots"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span data-i18n="preview">看畫面</span></button></div>
+<div class="row"><h2>XenoBrex</h2><button class="preview" hidden type="button" data-show="xb-shots" data-i18n-label="xb.preview" aria-label="看畫面：XenoBrex"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span data-i18n="preview">看畫面</span></button></div>
 <p class="desc" data-i18n="xb.desc">開啟調校檔、編輯表格、連接 ECU 即時調校。</p>
 <div class="gallery" id="xb-shots"><div class="row"><strong>XenoBrex</strong><button class="close" type="button" aria-label="關閉" data-i18n-label="close">×</button></div><img class="wide" id="xb-shot" width="1700" height="1080" src="img/xb/map-crosshair-zh.webp" data-i18n-alt="alt.xb" alt="XenoBrex 油圖與即時準星" loading="lazy">
     <p class="cap" data-i18n="shots.cap">畫面為介面示意。</p>
@@ -120,6 +120,7 @@
     <details>
       <summary data-i18n="faq.q3">XTune 安裝檔去哪裡拿？</summary>
       <p data-i18n="faq.a3">用 SAI 之類的工具，把自己手機上已安裝的 XTune 匯出成 .apks；手上已經有 .xapk 也可以直接匯入。</p>
+      <p id="xtune-arm64" data-i18n="faq.a3.arm64">目前 ReX 1.1.0／XenoBrex 0.2.0 要用 64 位元（arm64）的 XTune 安裝檔。從 APKPure 下載的 3.8.4 只有 32 位元，會匯入失敗，可以改用 3.8.1。</p>
     </details>
     <details>
       <summary data-i18n="faq.q4">會不會把 ECU 弄壞？</summary>

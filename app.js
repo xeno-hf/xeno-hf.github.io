@@ -16,6 +16,7 @@
     "hero.warn": "Unofficial. Not affiliated with aRacer. ECU tuning writes are untested on real vehicles. Use at your own risk.",
     "rex.tag": "Phone app",
     "rex.desc": "Live dashboard, ride logging and live tuning on your phone.",
+    "rex.preview": "Preview: ReX",
     "rex.shots": "ReX screenshots",
     "shots.cap": "Screens show the interface only.",
     "rex.android.req": "Android 10 or later",
@@ -23,9 +24,10 @@
     "rex.ios.req": "iOS 15 or later",
     "rex.ios.hint": "Can't be installed directly; sign it with your own Apple ID. The iOS build hasn't been launched on a device yet, and its connection to a real bike is unverified.",
     "rex.ios.how": "Install steps",
-    "rex.risk": "Tuning writes are untested on real bikes. Use at your own risk. Only gauges and controls on Android with Mini X have been verified on a bike.",
+    "rex.risk": "Live tuning, restore, stock tune restore, tuning password changes and QB flashing are untested on real bikes. Use at your own risk. An interrupted QB flash can leave the ECU unable to start. Only gauges and controls on Android with Mini X have been verified on a bike.",
     "xb.tag": "Desktop / iPad",
     "xb.desc": "Open tune files, edit tables and tune live.",
+    "xb.preview": "Preview: XenoBrex",
     "xb.ipad.small": "iPadOS 15+, sign it yourself",
     "xb.hint": "The installers are unsigned: on Windows and macOS, allow it manually the first time you open it. On Linux, make the AppImage executable first. The iPad build hasn't run on a real iPad or been connected to an ECU.",
     "xb.all": "All files on GitHub Releases (including the Linux .tar.gz)",
@@ -52,6 +54,7 @@
     "faq.a2": "Tuning needs a tune package (table definitions). Neither app includes definitions or keys; import them from your own XTune package or bring your own. ReX: import your own XTune (Android) package on the Tune tab, or sync from XenoBrex (sync is Android only for now). XenoBrex: import an XTune package; the desktop version can also use your own definitions folder, in which case paste the key in Settings. The dashboard works without one.",
     "faq.q3": "Where do I get the XTune package?",
     "faq.a3": "Export the XTune installed on your own phone as an .apks file, for example with SAI. An .xapk you already have can be imported too.",
+    "faq.a3.arm64": "For now, ReX 1.1.0 and XenoBrex 0.2.0 need a 64-bit (arm64) XTune package. Version 3.8.4 downloaded from APKPure is 32-bit only and fails to import; use 3.8.1 instead.",
     "faq.q4": "Can it brick my ECU?",
     "faq.a4": "It can. If a QB flash is interrupted or fails, the ECU may need to be flashed again before it will start. ReX mostly reads; when it connects it sets which data the ECU broadcasts. It writes to the ECU only when you press a dashboard control, start tuning, or confirm a password change or QB flash. Before tuning starts it reads the whole ECU and saves a backup, and won't start if the backup can't be saved. Every tuning function that writes to the ECU is untested on a real vehicle: tune with the bike stopped, in small steps, at your own risk.",
     "faq.q5": "Does it cost anything?",
@@ -286,6 +289,7 @@
     });
   }
   render();
+  document.getElementById("lang").hidden = false;
   load("rex");
   load("xb");
 })();
