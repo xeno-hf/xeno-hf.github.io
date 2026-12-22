@@ -128,7 +128,9 @@
     /CrOS/.test(ua) ? "chromeos" :
     /Windows/.test(ua) ? "windows" :
     /Macintosh|Mac OS X/.test(ua) ? "mac" :
-    (/Linux/.test(ua) && !touch) ? "linux" : "other";
+    // An Android phone asking for the desktop site also says "Linux" and has touch, but its main pointer is a finger;
+    // a Linux laptop with a touch screen still has a mouse or touchpad as its main pointer.
+    (/Linux/.test(ua) && (!touch || matchMedia("(hover: hover) and (pointer: fine)").matches)) ? "linux" : "other";
   if (/FBAN|FBAV|FB_IAB|FBIOS|Instagram|\bLine\/|MicroMessenger/.test(ua)) document.getElementById("inapp").hidden = false;
 
   const rel = { rex: null, xb: null };
