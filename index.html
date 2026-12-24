@@ -3,137 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ReX ＆ XenoBrex 下載</title>
-<meta name="description" content="ReX（Android／iPhone 儀表、錄製、即時調校）與 XenoBrex（電腦／iPad 調校工具）下載頁。非官方第三方軟體，與 aRacer 無關。寫入 ECU 的調校功能未經實車實測，風險自負。">
-<meta property="og:title" content="ReX ＆ XenoBrex 下載">
-<meta property="og:description" content="aRacer RC X 系列 ECU 的非官方儀表、錄製與調校工具。寫入 ECU 的調校功能未經實車實測，風險自負。">
+<title>ReX ＆ XenoBrex｜aRacer 儀表、騎乘紀錄與調校工具（非官方）</title>
+<meta name="description" content="ReX：Android、iPhone 的 aRacer 即時儀表、騎乘紀錄與調校。XenoBrex：Windows、Mac、Linux、iPad 的調校工具。免費開源。非官方，與 aRacer 無關；寫入 ECU 的調校功能未經實車實測，風險自負。">
+<link rel="canonical" href="https://xeno-hf.github.io/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xeno-hf.github.io/">
+<link rel="alternate" hreflang="en" href="https://xeno-hf.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://xeno-hf.github.io/en/">
+<meta property="og:title" content="ReX ＆ XenoBrex｜aRacer 儀表、騎乘紀錄與調校工具（非官方）">
+<meta property="og:description" content="ReX：Android、iPhone 的 aRacer 即時儀表、騎乘紀錄與調校。XenoBrex：Windows、Mac、Linux、iPad 的調校工具。免費開源。非官方，與 aRacer 無關；寫入 ECU 的調校功能未經實車實測，風險自負。">
 <meta property="og:image" content="https://xeno-hf.github.io/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ReX 橫向儀表介面示意">
 <meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://xeno-hf.github.io/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0A0C0D">
-<link rel="stylesheet" href="style.css?v=20261223a">
+<link rel="stylesheet" href="style.css?v=20261224a">
 </head>
 <body>
+<p id="other" class="inapp" lang="en" hidden>This page is also available in <a href="en/" hreflang="en">English</a>.</p>
 
 <div id="inapp" class="inapp" hidden>
-  <span data-i18n="inapp.body">從 App 選單選「用瀏覽器開啟」再下載；找不到這個選項就複製網址，貼到瀏覽器。</span>
-  <button id="copy" class="copy" type="button" data-i18n="inapp.copy">複製網址</button>
+  <span>從 App 選單選「用瀏覽器開啟」再下載；找不到這個選項就複製網址，貼到瀏覽器。</span>
+  <button id="copy" class="copy" type="button">複製網址</button>
   <span id="copy-status" class="copy-status" aria-live="polite"></span>
 </div>
 
 <header class="top"><div class="wrap bar">
 <a class="brand" href="#"><svg aria-hidden="true" viewBox="0 0 48 32" width="42" height="30" fill="currentColor"><path d="M1 1h11l9 11L32 1h14L26 20H16zM0 31l12-11 5 6-5 5zm23-9h11l8 9H30z"/></svg><span>xeno-hf</span></a>
-<nav><a href="#downloads" data-i18n="nav.dl">下載</a><a href="#ios" data-i18n="nav.install">iOS 安裝</a><a href="#faq" data-i18n="nav.faq">常見問題</a>
+<nav><a href="#downloads">下載</a><a href="#ios">iOS 安裝</a><a href="#faq">常見問題</a>
 <a class="git" href="https://github.com/xeno-hf">GitHub ↗</a>
-<button id="lang" type="button" lang="en" hidden>English</button></nav></div></header>
+<a id="lang" href="en/" hreflang="en" lang="en">English</a></nav></div></header>
 <main>
 <section class="hero"><div class="wrap">
 <div class="intro"><div class="kicker"><i></i> aRacer RC X SERIES</div>
 <h1>ReX <em>/</em> XenoBrex</h1>
-<p class="lead" data-i18n="hero.lead">機車儀表、騎乘紀錄與 ECU 調校。免費開源。</p>
-<div class="warning"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3l10 17H2zM12 9v4m0 3v.2"/></svg><span data-i18n="hero.warn">非官方工具，與 aRacer 無關。寫入 ECU 的調校功能未經實車實測，風險自負。</span></div>
+<p class="lead">機車儀表、騎乘紀錄與 ECU 調校。免費開源。</p>
+<div class="warning"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3l10 17H2zM12 9v4m0 3v.2"/></svg><span>非官方工具，與 aRacer 無關。寫入 ECU 的調校功能未經實車實測，風險自負。</span></div>
 </div><div id="pick">
 <p class="note"><b id="pick-device"></b><span id="pick-note"></span></p><div id="pick-actions"></div></div>
 </div></section>
 <div class="wrap products" id="downloads"><section id="rex" class="product">
-<div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 18h4"/></svg><span data-i18n="rex.tag">手機儀表</span></div>
+<div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 18h4"/></svg><span>手機儀表</span></div>
 <span class="ver" id="rex-ver"></span></div>
-<div class="row"><h2>ReX</h2><button class="preview" hidden type="button" data-show="rex-shots" data-i18n-label="rex.preview" aria-label="看畫面：ReX"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span data-i18n="preview">看畫面</span></button></div>
-<p class="desc" data-i18n="rex.desc">看即時數據、錄製騎乘紀錄、調整油圖。</p>
-<div class="gallery" id="rex-shots"><div class="row"><strong>ReX</strong><button class="close" type="button" aria-label="關閉" data-i18n-label="close">×</button></div><div class="shots" tabindex="0" role="group" data-i18n-label="rex.shots" aria-label="ReX 畫面">
-      <img src="img/rex/advanced.webp" width="640" height="1315" data-i18n-alt="alt.advanced" alt="進階儀表" loading="lazy">
-      <img src="img/rex/cruise.webp" width="640" height="1315" data-i18n-alt="alt.cruise" alt="巡航儀表" loading="lazy">
-      <img src="img/rex/monitor.webp" width="640" height="1315" data-i18n-alt="alt.monitor" alt="監控" loading="lazy">
-      <img src="img/rex/scope.webp" width="640" height="1315" data-i18n-alt="alt.scope" alt="多通道示波" loading="lazy">
-      <img src="img/rex/tune.webp" width="640" height="1339" data-i18n-alt="alt.tune" alt="即時調校" loading="lazy">
-      <img src="img/rex/recordings.webp" width="640" height="1315" data-i18n-alt="alt.recordings" alt="錄製紀錄" loading="lazy">
+<div class="row"><h2>ReX</h2><button class="preview" hidden type="button" data-show="rex-shots" aria-label="看畫面：ReX"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span>看畫面</span></button></div>
+<p class="desc">看即時數據、錄製騎乘紀錄、調整油圖。</p>
+<div class="gallery" id="rex-shots"><div class="row"><strong>ReX</strong><button class="close" type="button" aria-label="關閉">×</button></div><div class="shots" tabindex="0" role="group" aria-label="ReX 畫面">
+      <img src="img/rex/advanced.webp" width="640" height="1315" alt="進階儀表" loading="lazy">
+      <img src="img/rex/cruise.webp" width="640" height="1315" alt="巡航儀表" loading="lazy">
+      <img src="img/rex/monitor.webp" width="640" height="1315" alt="監控" loading="lazy">
+      <img src="img/rex/scope.webp" width="640" height="1315" alt="多通道示波" loading="lazy">
+      <img src="img/rex/tune.webp" width="640" height="1339" alt="即時調校" loading="lazy">
+      <img src="img/rex/recordings.webp" width="640" height="1315" alt="錄製紀錄" loading="lazy">
     </div>
-    <p class="cap" data-i18n="shots.cap">畫面為介面示意。</p>
+    <p class="cap">畫面為介面示意。</p>
 
 </div>
-<p class="risk" id="rex-dl" data-i18n="rex.risk">即時調校、還原、還原原廠調校、改調校密碼、QB 燒錄都未經實車實測，風險自負。QB 中斷可能導致 ECU 無法啟動。監控與儀表控制僅在 Android 搭配 Mini X 實測過。</p>
+<p class="risk" id="rex-dl">即時調校、還原、還原原廠調校、改調校密碼、QB 燒錄都未經實車實測，風險自負。QB 中斷可能導致 ECU 無法啟動。監控與儀表控制僅在 Android 搭配 Mini X 實測過。</p>
     <div class="dl-grid">
       <div class="dl card" id="req-android">
         <h3>Android</h3>
-        <p class="sub" data-i18n="rex.android.req">Android 10 以上</p>
+        <p class="sub">Android 10 以上</p>
         <a class="btn" id="rex-apk" href="https://github.com/xeno-hf/ReX/releases/latest">到 GitHub Releases 下載 ReX（Android）</a>
         <p class="meta" id="rex-apk-meta"></p>
-        <p class="hint" data-i18n="rex.android.hint">開啟下載的 APK。如果系統要求，請對開啟檔案的瀏覽器或檔案管理員開啟「允許這個來源」，再返回安裝。</p>
+        <p class="hint">開啟下載的 APK。如果系統要求，請對開啟檔案的瀏覽器或檔案管理員開啟「允許這個來源」，再返回安裝。</p>
       </div>
       <div class="dl card" id="req-ios">
         <h3>iPhone／iPad</h3>
-        <p class="sub" data-i18n="rex.ios.req">iOS 15 以上</p>
+        <p class="sub">iOS 15 以上</p>
         <a class="btn" id="rex-ipa" href="https://github.com/xeno-hf/ReX/releases/latest">到 GitHub Releases 下載 ReX IPA</a>
         <p class="meta" id="rex-ipa-meta"></p>
-        <p class="hint"><span data-i18n="rex.ios.hint">不能直接安裝，要用自己的 Apple ID 簽署。iOS 版還沒在實機上啟動過，也沒驗證實車連線。</span> <a href="#ios" data-i18n="rex.ios.how">安裝步驟</a></p>
+        <p class="hint"><span>不能直接安裝，要用自己的 Apple ID 簽署。目前的 iOS 安裝檔沒有在實機上測過，也沒驗證過實車連線。</span> <a href="#ios">安裝步驟</a></p>
       </div>
     </div>
 </section><section id="xb" class="product">
-<div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 3h16q2 0 2 2v11H2V5q0-2 2-2M12 16v5m-5 0h10"/></svg><span data-i18n="xb.tag">電腦與 iPad</span></div>
+<div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 3h16q2 0 2 2v11H2V5q0-2 2-2M12 16v5m-5 0h10"/></svg><span>電腦與 iPad</span></div>
 <span class="ver" id="xb-ver"></span></div>
-<div class="row"><h2>XenoBrex</h2><button class="preview" hidden type="button" data-show="xb-shots" data-i18n-label="xb.preview" aria-label="看畫面：XenoBrex"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span data-i18n="preview">看畫面</span></button></div>
-<p class="desc" data-i18n="xb.desc">開啟調校檔、編輯表格、連接 ECU 即時調校。</p>
-<div class="gallery" id="xb-shots"><div class="row"><strong>XenoBrex</strong><button class="close" type="button" aria-label="關閉" data-i18n-label="close">×</button></div><img class="wide" id="xb-shot" width="1700" height="1080" src="img/xb/map-crosshair-zh.webp" data-i18n-alt="alt.xb" alt="XenoBrex 油圖與即時準星" loading="lazy">
-    <p class="cap" data-i18n="shots.cap">畫面為介面示意。</p>
+<div class="row"><h2>XenoBrex</h2><button class="preview" hidden type="button" data-show="xb-shots" aria-label="看畫面：XenoBrex"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span>看畫面</span></button></div>
+<p class="desc">開啟調校檔、編輯表格、連接 ECU 即時調校。</p>
+<div class="gallery" id="xb-shots"><div class="row"><strong>XenoBrex</strong><button class="close" type="button" aria-label="關閉">×</button></div><img class="wide" id="xb-shot" width="1700" height="1080" src="img/xb/map-crosshair-zh.webp" alt="XenoBrex 油圖與即時準星" loading="lazy">
+    <p class="cap">畫面為介面示意。</p>
 
 </div>
-<p class="risk" data-i18n="xb.risk">所有 ECU 寫入功能均未經實車實測，風險自負。QB 中斷可能導致 ECU 無法啟動。</p>
+<p class="risk">所有 ECU 寫入功能均未經實車實測，風險自負。QB 中斷可能導致 ECU 無法啟動。</p>
     <div class="dl-grid four">
       <a class="btn" id="xb-msi" href="https://github.com/xeno-hf/XenoBrex/releases/latest">Windows <small>x64 .msi</small><small class="via">到 GitHub Releases</small></a>
       <a class="btn" id="xb-dmg" href="https://github.com/xeno-hf/XenoBrex/releases/latest">macOS <small>Apple Silicon</small><small class="via">到 GitHub Releases</small></a>
       <a class="btn" id="xb-appimage" href="https://github.com/xeno-hf/XenoBrex/releases/latest">Linux <small>x64 .AppImage</small><small class="via">到 GitHub Releases</small></a>
-      <a class="btn" id="xb-xbipa" href="https://github.com/xeno-hf/XenoBrex/releases/latest">iPad <small data-i18n="xb.ipad.small">iPadOS 15+，需自行簽署</small><small class="via">到 GitHub Releases</small></a>
+      <a class="btn" id="xb-xbipa" href="https://github.com/xeno-hf/XenoBrex/releases/latest">iPad <small>iPadOS 15+，需自行簽署</small><small class="via">到 GitHub Releases</small></a>
     </div>
-    <p class="hint" data-i18n="xb.hint">安裝檔沒有簽章，Windows 和 macOS 第一次開啟要手動放行；Linux 的 AppImage 要先給執行權限。iPad 版還沒在實機 iPad 上執行過，也沒接過 ECU。</p>
-    <p class="hint"><a href="https://github.com/xeno-hf/XenoBrex/releases/latest" data-i18n="xb.all">GitHub Releases 上的全部檔案（含 Linux .tar.gz）</a></p>
+    <p class="hint">安裝檔沒有簽章，Windows 和 macOS 第一次開啟要手動放行；Linux 的 AppImage 要先給執行權限。iPad 版還沒在實機 iPad 上執行過，也沒接過 ECU。</p>
+    <p class="hint"><a href="https://github.com/xeno-hf/XenoBrex/releases/latest">GitHub Releases 上的全部檔案（含 Linux .tar.gz）</a></p>
 </section></div><section id="ios" class="block">
   <div class="wrap">
-    <h2 data-i18n="ios.title">iPhone／iPad 怎麼安裝</h2>
-    <p data-i18n="ios.lead">IPA 要用 AltStore、Sideloadly 等工具，以自己的 Apple ID 簽署安裝。以 Sideloadly 為例：</p>
+    <h2>iPhone／iPad 怎麼安裝</h2>
+    <p>IPA 要用 AltStore、Sideloadly 等工具，以自己的 Apple ID 簽署安裝。以 Sideloadly 為例：</p>
     <ol class="steps">
-      <li data-i18n="ios.s1">電腦裝 Sideloadly（Windows 另需 Apple 官網版 iTunes、iCloud）</li>
-      <li data-i18n="ios.s2">iPhone／iPad 接電腦，按「信任」</li>
-      <li data-i18n="ios.s3">把 .ipa 拖進去，輸入 Apple ID，按 Start</li>
-      <li data-i18n="ios.s4">在手機上：設定 → 一般 → VPN 與裝置管理，信任你的 Apple ID</li>
-      <li data-i18n="ios.s5">iOS／iPadOS 16 以上：設定 → 隱私權與安全性 → 開發者模式，打開後重新開機並確認</li>
+      <li>電腦裝 Sideloadly（Windows 另需 Apple 官網版 iTunes、iCloud）</li>
+      <li>iPhone／iPad 接電腦，按「信任」</li>
+      <li>把 .ipa 拖進去，輸入 Apple ID，按 Start</li>
+      <li>在手機上：設定 → 一般 → VPN 與裝置管理，信任你的 Apple ID</li>
+      <li>iOS／iPadOS 16 以上：設定 → 隱私權與安全性 → 開發者模式，打開後重新開機並確認</li>
     </ol>
-    <p class="hint" data-i18n="ios.note">免費 Apple ID 簽的 App 每 7 天要重簽。</p>
+    <p class="hint">免費 Apple ID 簽的 App 每 7 天要重簽。</p>
   </div>
 </section>
 
 <section id="faq" class="block alt">
   <div class="wrap">
-    <h2 data-i18n="faq.title">常見問題</h2>
+    <h2>常見問題</h2>
 
     <details>
-      <summary data-i18n="faq.q1">支援哪些 ECU？</summary>
-      <p data-i18n="faq.a1">aRacer RC X 系列。ReX 的監控與儀表控制只有 Android 版搭配 Mini X 實車驗證過；iOS 實車連線與其他型號都還沒驗證。</p>
+      <summary>XTune 有沒有電腦版？</summary>
+      <p><a href="#xb">XenoBrex</a> 不是 XTune 的電腦版，是另一套非官方工具。可以在 Windows、Mac（Apple Silicon）、Linux 和 iPad 上修改 XTune 調校檔，也能用 Wi-Fi 連 ECU 即時調校。iPad 版還沒在實機上執行過。</p>
+      <p>XTune 官方有哪些版本，請查 aRacer 的說明。</p>
     </details>
     <details>
-      <summary data-i18n="faq.q2">裝好了，為什麼不能調校？</summary>
-      <p data-i18n="faq.a2">調校要有調校包（表的定義）；兩個軟體都不附定義檔與金鑰，要從自己的 XTune 安裝檔匯入，或自己準備。ReX：在調校頁匯入自己的 XTune（Android 版）安裝檔，或從 XenoBrex 同步（同步目前只有 Android 版）。XenoBrex：匯入 XTune 安裝檔，桌面版也可以選自己的定義檔資料夾，這時金鑰要另外在設定裡貼上。只看儀表不用。</p>
+      <summary>iPhone 怎麼裝 ReX？</summary>
+      <p>需要 iOS 15 以上和一台電腦。下載 IPA，用自己的 Apple ID 簽署安裝：<a href="#ios">安裝步驟</a></p>
+      <p>目前的 iOS 安裝檔沒有在實機上測過，也沒驗證過實車連線。</p>
     </details>
     <details>
-      <summary data-i18n="faq.q3">XTune 安裝檔去哪裡拿？</summary>
-      <p data-i18n="faq.a3">用 SAI 之類的工具，把自己手機上已安裝的 XTune 匯出成 .apks；手上已經有 .xapk 也可以直接匯入。</p>
+      <summary>支援哪些 aRacer ECU？</summary>
+      <p>aRacer RC X 系列。XenoBrex 可以開 Mini X、Super X、Mini XX、Super XX 等型號的調校檔。</p>
+      <p>實車只測過 Android 版 ReX 搭配 Mini X 的監控與儀表控制。iOS 連線和其他型號都還沒實車測過。</p>
     </details>
     <details>
-      <summary data-i18n="faq.q4">會不會把 ECU 弄壞？</summary>
-      <p data-i18n="faq.a4">有可能。QB 燒錄中斷或失敗的話，ECU 可能要再燒一次才能開機。ReX 平常只讀，連線時會設定 ECU 要廣播哪些資料；只有按儀表控制鈕、開始調校，或自己確認改調校密碼、QB 燒錄時才會寫入 ECU。開始調校前會整份讀回 ECU、存好備份，備份存不起來就不開始。所有寫入 ECU 的調校功能都未經實車實測，請停車調、小幅改，風險自負。</p>
+      <summary>ReX 可以跟 XTune 同時連線嗎？</summary>
+      <p>不行，ECU 一次只接受一個連線。ReX 連上後，XTune 會斷線。</p>
     </details>
     <details>
-      <summary data-i18n="faq.q5">要錢嗎？</summary>
-      <p data-i18n="faq.a5">免費，開源（GPL-3.0）。</p>
+      <summary>ReX 的騎乘紀錄可以用 XTune 開嗎？</summary>
+      <p>可以，ReX 錄的 .loga 與 XTune 相容。檔案含手機 GPS 欄位，分享前請確認會不會透露騎乘路線。</p>
     </details>
     <details>
-      <summary data-i18n="faq.q6">有問題要去哪裡問？</summary>
-      <p><span data-i18n="faq.a6">到 GitHub Discussions：</span>
-        <a href="https://github.com/xeno-hf/ReX/discussions">ReX</a> ・
-        <a href="https://github.com/xeno-hf/XenoBrex/discussions">XenoBrex</a></p>
+      <summary>裝好 ReX 或 XenoBrex，為什麼不能調校？</summary>
+      <p>兩個都不附定義檔與金鑰。最簡單的方式是匯入自己的 XTune（Android 版）安裝檔：ReX 在「調校」頁匯入，XenoBrex 第一次開啟時匯入。</p>
+      <p>Android 版 ReX 也可以從電腦版 XenoBrex 同步調校包。電腦版 XenoBrex 也可以用自己的定義檔資料夾，金鑰另外在設定裡貼上。</p>
+      <p>只看儀表不用匯入。</p>
+    </details>
+    <details>
+      <summary>XTune 安裝檔（.xapk／.apks）去哪裡拿？</summary>
+      <p>用 SAI 等工具，把自己手機上的 XTune 匯出成 .apks。已經有 .xapk 的話可以直接匯入。</p>
+    </details>
+    <details>
+      <summary>會不會把 ECU 弄壞？</summary>
+      <p>有可能。所有寫入 ECU 的調校功能都未經實車實測，請停車調、小幅改，風險自負。QB 燒錄中斷或失敗的話，ECU 可能要重燒才能啟動。</p>
+      <p>ReX 平常只讀，連線時會設定 ECU 要廣播哪些資料。這些時候會寫入：按儀表控制鈕、開始調校後改表或用功能專頁、停止調校（會送出還沒送的修改），以及自己確認還原、改調校密碼或 QB 燒錄。</p>
+      <p>開始調校前會讀回整份調校、存好備份並核對，備份存不起來就不開始。XenoBrex 連上 ECU 開放寫入後，改表停手約 1.2 秒就會寫進去。</p>
+    </details>
+    <details>
+      <summary>是 aRacer 官方的嗎？要錢嗎？</summary>
+      <p>不是官方，與 aRacer 無關。兩個都免費、開源（GPL-3.0）。</p>
+    </details>
+    <details>
+      <summary>有問題去哪裡問？</summary>
+      <p><a href="https://github.com/xeno-hf/ReX/discussions">ReX 討論區</a> ・ <a href="https://github.com/xeno-hf/XenoBrex/discussions">XenoBrex 討論區</a></p>
     </details>
   </div>
 </section>
@@ -145,6 +172,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261223a"></script>
+<script src="app.js?v=20261224a"></script>
 </body>
 </html>

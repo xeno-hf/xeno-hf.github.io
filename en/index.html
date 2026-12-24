@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReX &amp; XenoBrex: aRacer gauges, ride logs and tuning (unofficial)</title>
+<meta name="description" content="ReX: live aRacer gauges, ride logs and tuning on Android and iPhone. XenoBrex: tuning on Windows, Mac, Linux and iPad. Free and open source. Unofficial, not affiliated with aRacer. ECU tuning writes are untested on real vehicles; use at your own risk.">
+<link rel="canonical" href="https://xeno-hf.github.io/en/">
+<link rel="alternate" hreflang="zh-Hant" href="https://xeno-hf.github.io/">
+<link rel="alternate" hreflang="en" href="https://xeno-hf.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://xeno-hf.github.io/en/">
+<meta property="og:title" content="ReX &amp; XenoBrex: aRacer gauges, ride logs and tuning (unofficial)">
+<meta property="og:description" content="ReX: live aRacer gauges, ride logs and tuning on Android and iPhone. XenoBrex: tuning on Windows, Mac, Linux and iPad. Free and open source. Unofficial, not affiliated with aRacer. ECU tuning writes are untested on real vehicles; use at your own risk.">
+<meta property="og:image" content="https://xeno-hf.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ReX landscape dashboard">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:url" content="https://xeno-hf.github.io/en/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0C0D">
+<link rel="stylesheet" href="../style.css?v=20261224a">
+</head>
+<body>
+<p id="other" class="inapp" lang="zh-Hant" hidden>這一頁有<a href="../" hreflang="zh-Hant">繁體中文版</a>。</p>
+
+<div id="inapp" class="inapp" hidden>
+  <span>Use the app's menu to open this page in your browser, then download. If there's no such option, copy the link and paste it into your browser.</span>
+  <button id="copy" class="copy" type="button">Copy link</button>
+  <span id="copy-status" class="copy-status" aria-live="polite"></span>
+</div>
+
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#"><svg aria-hidden="true" viewBox="0 0 48 32" width="42" height="30" fill="currentColor"><path d="M1 1h11l9 11L32 1h14L26 20H16zM0 31l12-11 5 6-5 5zm23-9h11l8 9H30z"/></svg><span>xeno-hf</span></a>
+<nav><a href="#downloads">Downloads</a><a href="#ios">iOS</a><a href="#faq">FAQ</a>
+<a class="git" href="https://github.com/xeno-hf">GitHub ↗</a>
+<a id="lang" href="../" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="intro"><div class="kicker"><i></i> aRacer RC X SERIES</div>
+<h1>ReX <em>/</em> XenoBrex</h1>
+<p class="lead">Free, open-source tools for live gauges, ride logs and ECU tuning.</p>
+<div class="warning"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3l10 17H2zM12 9v4m0 3v.2"/></svg><span>Unofficial. Not affiliated with aRacer. ECU tuning writes are untested on real vehicles. Use at your own risk.</span></div>
+</div><div id="pick">
+<p class="note"><b id="pick-device"></b><span id="pick-note"></span></p><div id="pick-actions"></div></div>
+</div></section>
+<div class="wrap products" id="downloads"><section id="rex" class="product">
+<div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 18h4"/></svg><span>Phone app</span></div>
+<span class="ver" id="rex-ver"></span></div>
+<div class="row"><h2>ReX</h2><button class="preview" hidden type="button" data-show="rex-shots" aria-label="Preview: ReX"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span>Preview</span></button></div>
+<p class="desc">Live dashboard, ride logging and live tuning on your phone.</p>
+<div class="gallery" id="rex-shots"><div class="row"><strong>ReX</strong><button class="close" type="button" aria-label="Close">×</button></div><div class="shots" tabindex="0" role="group" aria-label="ReX screenshots">
+      <img src="../img/rex/advanced.webp" width="640" height="1315" alt="Advanced dashboard" loading="lazy">
+      <img src="../img/rex/cruise.webp" width="640" height="1315" alt="Cruise dashboard" loading="lazy">
+      <img src="../img/rex/monitor.webp" width="640" height="1315" alt="Monitor" loading="lazy">
+      <img src="../img/rex/scope.webp" width="640" height="1315" alt="Multi-channel scope" loading="lazy">
+      <img src="../img/rex/tune.webp" width="640" height="1339" alt="Live tuning" loading="lazy">
+      <img src="../img/rex/recordings.webp" width="640" height="1315" alt="Recordings" loading="lazy">
+    </div>
+    <p class="cap">Screens show the interface only.</p>
+
+</div>
+<p class="risk" id="rex-dl">Live tuning, restore, stock tune restore, tuning password changes and QB flashing are untested on real bikes. Use at your own risk. An interrupted QB flash can leave the ECU unable to start. Only monitoring and dashboard controls on Android with Mini X have been verified on a bike.</p>
+    <div class="dl-grid">
+      <div class="dl card" id="req-android">
+        <h3>Android</h3>
+        <p class="sub">Android 10 or later</p>
+        <a class="btn" id="rex-apk" href="https://github.com/xeno-hf/ReX/releases/latest">Get ReX (Android) on GitHub Releases</a>
+        <p class="meta" id="rex-apk-meta"></p>
+        <p class="hint">Open the downloaded APK. If asked, turn on “Allow from this source” for the browser or file manager that opened it, then go back and install.</p>
+      </div>
+      <div class="dl card" id="req-ios">
+        <h3>iPhone／iPad</h3>
+        <p class="sub">iOS 15 or later</p>
+        <a class="btn" id="rex-ipa" href="https://github.com/xeno-hf/ReX/releases/latest">Get ReX IPA on GitHub Releases</a>
+        <p class="meta" id="rex-ipa-meta"></p>
+        <p class="hint"><span>Can't be installed directly; sign it with your own Apple ID. The current iOS build hasn't been tested on a real device, and its connection to a real bike is unverified.</span> <a href="#ios">Install steps</a></p>
+      </div>
+    </div>
+</section><section id="xb" class="product">
+<div class="row"><div class="label"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4 3h16q2 0 2 2v11H2V5q0-2 2-2M12 16v5m-5 0h10"/></svg><span>Desktop / iPad</span></div>
+<span class="ver" id="xb-ver"></span></div>
+<div class="row"><h2>XenoBrex</h2><button class="preview" hidden type="button" data-show="xb-shots" aria-label="Preview: XenoBrex"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 8h1"/></svg><span>Preview</span></button></div>
+<p class="desc">Open tune files, edit tables and tune live.</p>
+<div class="gallery" id="xb-shots"><div class="row"><strong>XenoBrex</strong><button class="close" type="button" aria-label="Close">×</button></div><img class="wide" id="xb-shot" width="1700" height="1080" src="../img/xb/map-crosshair.webp" alt="XenoBrex fuel map with live crosshair" loading="lazy">
+    <p class="cap">Screens show the interface only.</p>
+
+</div>
+<p class="risk">All ECU writes are untested on real bikes. Use at your own risk. An interrupted QB flash can leave the ECU unable to start.</p>
+    <div class="dl-grid four">
+      <a class="btn" id="xb-msi" href="https://github.com/xeno-hf/XenoBrex/releases/latest">Windows <small>x64 .msi</small><small class="via">via GitHub Releases</small></a>
+      <a class="btn" id="xb-dmg" href="https://github.com/xeno-hf/XenoBrex/releases/latest">macOS <small>Apple Silicon</small><small class="via">via GitHub Releases</small></a>
+      <a class="btn" id="xb-appimage" href="https://github.com/xeno-hf/XenoBrex/releases/latest">Linux <small>x64 .AppImage</small><small class="via">via GitHub Releases</small></a>
+      <a class="btn" id="xb-xbipa" href="https://github.com/xeno-hf/XenoBrex/releases/latest">iPad <small>iPadOS 15+, sign it yourself</small><small class="via">via GitHub Releases</small></a>
+    </div>
+    <p class="hint">The installers are unsigned: on Windows and macOS, allow it manually the first time you open it. On Linux, make the AppImage executable first. The iPad build hasn't run on a real iPad or been connected to an ECU.</p>
+    <p class="hint"><a href="https://github.com/xeno-hf/XenoBrex/releases/latest">All files on GitHub Releases (including the Linux .tar.gz)</a></p>
+</section></div><section id="ios" class="block">
+  <div class="wrap">
+    <h2>Installing on iPhone / iPad</h2>
+    <p>Sign and install the IPA with your own Apple ID using a tool such as AltStore or Sideloadly. With Sideloadly:</p>
+    <ol class="steps">
+      <li>Install Sideloadly on a computer (on Windows, also iTunes and iCloud from Apple's website)</li>
+      <li>Connect the iPhone / iPad and tap “Trust”</li>
+      <li>Drag in the .ipa, enter your Apple ID, click Start</li>
+      <li>On the phone: Settings → General → VPN &amp; Device Management, and trust your Apple ID</li>
+      <li>iOS / iPadOS 16 or later: Settings → Privacy &amp; Security → Developer Mode, turn it on, restart, then confirm</li>
+    </ol>
+    <p class="hint">Apps signed with a free Apple ID must be re-signed every 7 days.</p>
+  </div>
+</section>
+
+<section id="faq" class="block alt">
+  <div class="wrap">
+    <h2>FAQ</h2>
+
+    <details>
+      <summary>Is XTune available for PC or Mac?</summary>
+      <p><a href="#xb">XenoBrex</a> is not a PC version of XTune; it is a separate, unofficial tool. It edits XTune tune files on Windows, Mac (Apple Silicon), Linux and iPad, and can tune the ECU live over Wi-Fi. The iPad version hasn't run on a real iPad yet.</p>
+      <p>For official XTune versions, check with aRacer.</p>
+    </details>
+    <details>
+      <summary>How do I install ReX on iPhone?</summary>
+      <p>You need iOS 15 or later and a computer. Download the IPA, then sign and install it with your own Apple ID: <a href="#ios">install steps</a></p>
+      <p>The current iOS build hasn't been tested on a real device, and its connection to a real bike is unverified.</p>
+    </details>
+    <details>
+      <summary>Which aRacer ECUs are supported?</summary>
+      <p>The aRacer RC X series. XenoBrex opens tune files from the Mini X, Super X, Mini XX, Super XX and others.</p>
+      <p>On a real bike, only monitoring and dashboard controls in ReX for Android with a Mini X have been tested. The iOS connection and other models have not.</p>
+    </details>
+    <details>
+      <summary>Can ReX and XTune connect at the same time?</summary>
+      <p>No. The ECU accepts one connection at a time, so XTune disconnects when ReX connects.</p>
+    </details>
+    <details>
+      <summary>Can XTune open ride logs from ReX?</summary>
+      <p>Yes, ReX records XTune-compatible .loga files. They include phone GPS channels, so check whether a file reveals your route before sharing it.</p>
+    </details>
+    <details>
+      <summary>Why can't I tune after installing ReX or XenoBrex?</summary>
+      <p>Neither includes table definitions or keys. The easiest way is to import your own XTune (Android) package: on the Tune tab in ReX, or when you first open XenoBrex.</p>
+      <p>ReX for Android can also sync a tune pack from XenoBrex on a computer. The desktop version of XenoBrex can use your own definitions folder too; paste the keys in Settings.</p>
+      <p>The dashboard works without them.</p>
+    </details>
+    <details>
+      <summary>Where do I get the XTune package (.xapk / .apks)?</summary>
+      <p>Export XTune from your own phone as an .apks file with a tool such as SAI. An .xapk you already have works too.</p>
+    </details>
+    <details>
+      <summary>Can it brick my ECU?</summary>
+      <p>It can. Every tuning function that writes to the ECU is untested on a real vehicle: tune with the bike stopped, in small steps, at your own risk. If a QB flash is interrupted or fails, the ECU may not start until it is flashed again.</p>
+      <p>ReX mostly reads; when it connects it sets which data the ECU broadcasts. It writes when you press a dashboard control, edit tables or use function pages after starting tuning, stop tuning (it sends anything not sent yet), or confirm a restore, a tuning password change or a QB flash.</p>
+      <p>Before tuning, it reads back the whole calibration, then saves and checks a backup. If the backup can't be saved, tuning doesn't start. In XenoBrex, once writing is enabled, an edit is written about 1.2 seconds after you stop.</p>
+    </details>
+    <details>
+      <summary>Are these official aRacer apps? Are they free?</summary>
+      <p>They are unofficial and not affiliated with aRacer. Both are free and open source (GPL-3.0).</p>
+    </details>
+    <details>
+      <summary>Where can I ask questions?</summary>
+      <p><a href="https://github.com/xeno-hf/ReX/discussions">ReX discussions</a> · <a href="https://github.com/xeno-hf/XenoBrex/discussions">XenoBrex discussions</a></p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="https://github.com/xeno-hf/ReX">GitHub · ReX</a> ・ <a href="https://github.com/xeno-hf/XenoBrex">GitHub · XenoBrex</a> ・ GPL-3.0</p>
+  </div>
+</footer>
+
+<script src="../app.js?v=20261224a"></script>
+</body>
+</html>

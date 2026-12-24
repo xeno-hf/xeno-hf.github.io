@@ -4,68 +4,6 @@
   const REPO = { rex: "xeno-hf/ReX", xb: "xeno-hf/XenoBrex" };
   const LATEST = (r) => `https://github.com/${r}/releases/latest`;
 
-  const EN = {
-    "nav.dl": "Downloads", "nav.install": "iOS", "preview": "Preview", "close": "Close",
-    "title": "ReX & XenoBrex downloads",
-    "inapp.body": "Use the app's menu to open this page in your browser, then download. If there's no such option, copy the link and paste it into your browser.",
-    "inapp.copy": "Copy link",
-    "nav.faq": "FAQ",
-    "hero.lead": "Free, open-source tools for live gauges, ride logs and ECU tuning.",
-    "pick.label": "Your device",
-    "pick.all": "All downloads",
-    "hero.warn": "Unofficial. Not affiliated with aRacer. ECU tuning writes are untested on real vehicles. Use at your own risk.",
-    "rex.tag": "Phone app",
-    "rex.desc": "Live dashboard, ride logging and live tuning on your phone.",
-    "rex.preview": "Preview: ReX",
-    "rex.shots": "ReX screenshots",
-    "shots.cap": "Screens show the interface only.",
-    "rex.android.req": "Android 10 or later",
-    "rex.android.hint": "Open the downloaded APK. If asked, turn on “Allow from this source” for the browser or file manager that opened it, then go back and install.",
-    "rex.ios.req": "iOS 15 or later",
-    "rex.ios.hint": "Can't be installed directly; sign it with your own Apple ID. The iOS build hasn't been launched on a device yet, and its connection to a real bike is unverified.",
-    "rex.ios.how": "Install steps",
-    "rex.risk": "Live tuning, restore, stock tune restore, tuning password changes and QB flashing are untested on real bikes. Use at your own risk. An interrupted QB flash can leave the ECU unable to start. Only monitoring and dashboard controls on Android with Mini X have been verified on a bike.",
-    "xb.tag": "Desktop / iPad",
-    "xb.desc": "Open tune files, edit tables and tune live.",
-    "xb.preview": "Preview: XenoBrex",
-    "xb.ipad.small": "iPadOS 15+, sign it yourself",
-    "xb.hint": "The installers are unsigned: on Windows and macOS, allow it manually the first time you open it. On Linux, make the AppImage executable first. The iPad build hasn't run on a real iPad or been connected to an ECU.",
-    "xb.all": "All files on GitHub Releases (including the Linux .tar.gz)",
-    "xb.risk": "All ECU writes are untested on real bikes. Use at your own risk. An interrupted QB flash can leave the ECU unable to start.",
-    "alt.advanced": "Advanced dashboard",
-    "alt.cruise": "Cruise dashboard",
-    "alt.monitor": "Monitor",
-    "alt.scope": "Multi-channel scope",
-    "alt.tune": "Live tuning",
-    "alt.recordings": "Recordings",
-    "alt.xb": "XenoBrex fuel map with live crosshair",
-    "ios.title": "Installing on iPhone / iPad",
-    "ios.lead": "Sign and install the IPA with your own Apple ID using a tool such as AltStore or Sideloadly. With Sideloadly:",
-    "ios.s1": "Install Sideloadly on a computer (on Windows, also iTunes and iCloud from Apple's website)",
-    "ios.s2": "Connect the iPhone / iPad and tap “Trust”",
-    "ios.s3": "Drag in the .ipa, enter your Apple ID, click Start",
-    "ios.s4": "On the phone: Settings → General → VPN & Device Management, and trust your Apple ID",
-    "ios.s5": "iOS / iPadOS 16 or later: Settings → Privacy & Security → Developer Mode, turn it on, restart, then confirm",
-    "ios.note": "Apps signed with a free Apple ID must be re-signed every 7 days.",
-    "faq.title": "FAQ",
-    "faq.q1": "Which ECUs are supported?",
-    "faq.a1": "aRacer RC X series. ReX monitoring and dashboard controls are only verified on a real bike with the Android app and a Mini X; the iOS connection and other models are unverified.",
-    "faq.q2": "Why can't I tune after installing?",
-    "faq.a2": "Tuning needs a tune package (table definitions). Neither app includes definitions or keys; import them from your own XTune package or bring your own. ReX: import your own XTune (Android) package on the Tune tab, or sync from XenoBrex (sync is Android only for now). XenoBrex: import an XTune package; the desktop version can also use your own definitions folder, in which case paste the key in Settings. The dashboard works without one.",
-    "faq.q3": "Where do I get the XTune package?",
-    "faq.a3": "Export the XTune installed on your own phone as an .apks file, for example with SAI. An .xapk you already have can be imported too.",
-    "faq.q4": "Can it brick my ECU?",
-    "faq.a4": "It can. If a QB flash is interrupted or fails, the ECU may need to be flashed again before it will start. ReX mostly reads; when it connects it sets which data the ECU broadcasts. It writes to the ECU only when you press a dashboard control, start tuning, or confirm a password change or QB flash. Before tuning starts it reads the whole ECU and saves a backup, and won't start if the backup can't be saved. Every tuning function that writes to the ECU is untested on a real vehicle: tune with the bike stopped, in small steps, at your own risk.",
-    "faq.q5": "Does it cost anything?",
-    "faq.a5": "Free and open source (GPL-3.0).",
-    "faq.q6": "Where can I ask questions?",
-    "faq.a6": "On GitHub Discussions:",
-  };
-  const ZH = { title: document.title };
-  document.querySelectorAll("[data-i18n]").forEach((el) => { ZH[el.dataset.i18n] = el.textContent; });
-  document.querySelectorAll("[data-i18n-alt]").forEach((el) => { ZH[el.dataset.i18nAlt] = el.alt; });
-  document.querySelectorAll("[data-i18n-label]").forEach((el) => { ZH[el.dataset.i18nLabel] = el.getAttribute("aria-label"); });
-
   const T = {
     zh: {
       android: "Android 手機", iphone: "iPhone", ipad: "iPad", windows: "Windows 電腦", mac: "Mac", linux: "Linux 電腦", chromeos: "Chromebook", other: "無法判斷",
@@ -111,12 +49,15 @@
     },
   };
 
-  const store = {
-    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { return; } },
-  };
-  const saved = store.get("lang");
-  let lang = saved === "zh" || saved === "en" ? saved : (navigator.language || "zh").toLowerCase().startsWith("zh") ? "zh" : "en";
+  const lang = document.documentElement.lang === "en" ? "en" : "zh";
+  // Each language has its own URL. No redirect: only offer the other page when the browser prefers it.
+  const prefersZh = (navigator.language || "").toLowerCase().startsWith("zh");
+  if (navigator.language && prefersZh !== (lang === "zh")) {
+    const other = document.getElementById("other");
+    if (other) other.hidden = false;
+  }
+  // Keep the reader's place when switching language
+  document.querySelectorAll("a[hreflang]").forEach((a) => a.addEventListener("click", () => { a.hash = location.hash; }));
 
   const ua = navigator.userAgent || "";
   const touch = navigator.maxTouchPoints > 0;
@@ -192,16 +133,6 @@
 
   function render() {
     const t = T[lang];
-    const tr = (k) => (lang === "en" ? EN[k] || ZH[k] : ZH[k]);
-    document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
-    document.title = tr("title");
-    document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = tr(el.dataset.i18n); });
-    document.querySelectorAll("[data-i18n-alt]").forEach((el) => { el.alt = tr(el.dataset.i18nAlt); });
-    document.querySelectorAll("[data-i18n-label]").forEach((el) => { el.setAttribute("aria-label", tr(el.dataset.i18nLabel)); });
-    const lb = document.getElementById("lang");
-    lb.textContent = lang === "zh" ? "English" : "繁體中文";
-    lb.lang = lang === "zh" ? "en" : "zh-Hant";
-    document.getElementById("xb-shot").src = lang === "zh" ? "img/xb/map-crosshair-zh.webp" : "img/xb/map-crosshair.webp";
 
     for (const key of ["rex", "xb"]) {
       document.getElementById(key + "-ver").textContent = rel[key] ? t.ver(rel[key].tag_name, day(rel[key].published_at)) : "";
@@ -257,13 +188,6 @@
     }
   }
 
-  document.getElementById("lang").addEventListener("click", () => {
-    lang = lang === "zh" ? "en" : "zh";
-    store.set("lang", lang);
-    document.getElementById("copy-status").textContent = "";
-    render();
-  });
-
   document.getElementById("copy").addEventListener("click", async () => {
     const og = document.querySelector('meta[property="og:url"]');
     const url = og ? og.content : location.origin + "/";
@@ -290,7 +214,6 @@
     });
   }
   render();
-  document.getElementById("lang").hidden = false;
   load("rex");
   load("xb");
 })();
